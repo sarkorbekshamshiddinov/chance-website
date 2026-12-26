@@ -1,234 +1,200 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>chance. — Good things start with a chance | Warsaw beta</title>
-<meta name="description" content="chance. is a warmer way to meet people in Warsaw: dating, social groups and places to discover together. Join the closed-beta waitlist.">
+<title>chance. — randki i poznawanie ludzi w Warszawie</title>
+<meta name="description" content="Mniej przesuwania. Więcej życia. Poznaj kogoś, znajdź swoich ludzi i odkrywaj Warszawę razem z Chance — aplikacją randkową i społecznościową tworzoną najpierw dla Warszawy.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="chance. — Good things start with a chance">
-<meta property="og:description" content="Meet someone who feels right. Find your people. Discover Warsaw together. Join the closed-beta waitlist.">
+<meta property="og:site_name" content="chance.">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="chance. — Mniej przesuwania. Więcej życia.">
+<meta property="og:description" content="Poznaj kogoś. Znajdź swoich ludzi. Odkrywaj Warszawę razem.">
 <meta property="og:url" content="https://chancedatingapp.pl/">
-<meta property="og:image" content="https://chancedatingapp.pl/assets/logo.svg">
-<meta property="og:image:alt" content="chance. heart-infinity logo">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="chance. — Good things start with a chance">
-<meta name="twitter:description" content="Meet someone who feels right. Find your people. Discover Warsaw together.">
+<meta property="og:image" content="https://chancedatingapp.pl/assets/og.png">
+<meta property="og:image:alt" content="Logo chance. — serce i nieskończoność">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://chancedatingapp.pl/assets/og.png">
+<meta name="twitter:title" content="chance. — Mniej przesuwania. Więcej życia.">
+<meta name="twitter:description" content="Poznaj kogoś. Znajdź swoich ludzi. Odkrywaj Warszawę razem.">
 <link rel="canonical" href="https://chancedatingapp.pl/">
-<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
-<meta name="theme-color" content="#FFF9F2">
+<link rel="alternate" hreflang="pl" href="https://chancedatingapp.pl/">
+<link rel="alternate" hreflang="x-default" href="https://chancedatingapp.pl/">
+<meta name="theme-color" content="#FFF6EC">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="apple-touch-icon" href="assets/logo.svg">
+<link rel="stylesheet" href="assets/style.css?v=3">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"chance.","url":"https://chancedatingapp.pl/","inLanguage":"pl","description":"Aplikacja randkowa i społecznościowa tworzona najpierw dla Warszawy."}
+</script>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
 <header class="nav">
-  <a class="brand" href="#top" aria-label="chance.">
-    <img src="assets/logo.svg" alt="" width="34" height="34">
-    <span>chance.</span>
-  </a>
-  <nav class="nav-links" id="navLinks" aria-label="Main">
-    <a href="#how" data-i18n="nav_how">How it works</a>
-    <a href="#features" data-i18n="nav_features">Features</a>
-    <a href="#safety" data-i18n="nav_safety">Safety</a>
-    <a href="#beta" data-i18n="nav_beta">Warsaw beta</a>
+  <a class="brand" href="#top" aria-label="chance."><img src="assets/logo.svg" alt="" width="36" height="36"><span>chance<em>.</em></span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Główna">
+    <a href="#experience" data-i18n="nav_exp">Doświadczenie</a>
+    <a href="#how" data-i18n="nav_how">Jak to działa</a>
+    <a href="#safety" data-i18n="nav_safety">Bezpieczeństwo</a>
+    <a href="#warsaw" data-i18n="nav_warsaw">Warszawa</a>
   </nav>
   <div class="nav-actions">
-    <label class="lang">
-      <span class="sr" data-i18n="lang_label">Language</span>
-      <select id="langSelect" aria-label="Language">
-        <option value="en">EN</option>
-        <option value="pl">PL</option>
-        <option value="uz">UZ</option>
-        <option value="ru">RU</option>
-        <option value="uk">UA</option>
-      </select>
-    </label>
-    <a class="btn btn-small" href="#waitlist" data-i18n="nav_join">Join waitlist</a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
-      <span></span><span></span>
-    </button>
+    <label class="lang"><span class="sr" data-i18n="lang_label">Język</span>
+      <select id="langSelect" aria-label="Język">
+        <option value="pl" selected>PL</option><option value="en">EN</option>
+        <option value="uz">UZ</option><option value="ru">RU</option><option value="uk">UA</option>
+      </select></label>
+    <a class="btn btn-small" href="#early" data-i18n="cta_main">Wczesny dostęp</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Menu"><span></span><span></span></button>
   </div>
 </header>
 
 <main id="main">
-<!-- HERO -->
 <section class="hero" id="top">
   <div class="hero-copy reveal">
-    <p class="eyebrow" data-i18n="hero_eyebrow">Warsaw first · Closed beta soon</p>
-    <h1 data-i18n="hero_title">Good things start with a chance.</h1>
-    <p class="lead" data-i18n="hero_lead">Meet someone who feels right. Find your people. Discover Warsaw together.</p>
+    <p class="eyebrow" data-i18n="hero_eyebrow">Najpierw Warszawa · Randki i poznawanie ludzi</p>
+    <h1><span data-i18n="hero_t1">Mniej przesuwania.</span><span class="accent" data-i18n="hero_t2">Więcej życia.</span></h1>
+    <p class="lead" data-i18n="hero_lead">Poznaj kogoś. Znajdź swoich ludzi. Odkrywaj Warszawę razem.</p>
     <div class="cta-row">
-      <a class="btn" href="#waitlist" data-i18n="hero_cta1">Join the Warsaw beta</a>
-      <a class="btn btn-ghost" href="#how" data-i18n="hero_cta2">See how Chance works</a>
+      <a class="btn" href="#early" data-i18n="cta_main">Wczesny dostęp</a>
+      <a class="btn btn-ghost" href="#how" data-i18n="hero_cta2">Zobacz, jak to działa</a>
     </div>
-    <p class="fine" data-i18n="hero_fine">A chance to meet. A chance to connect. A chance for something real.</p>
+    <p class="fine" data-i18n="hero_fine">Dobre rzeczy zaczynają się od szansy. Zamknięta beta jeszcze się nie otworzyła — bez wymyślonych dat.</p>
   </div>
+
   <div class="phones reveal" aria-hidden="true">
-    <div class="phone phone-back">
-      <div class="screen">
-        <div class="mock-top"><span class="mock-logo">chance.</span><span class="mock-city">Warsaw</span></div>
-        <div class="mock-card mock-place">
-          <div class="mock-place-art"></div>
-          <b>Łazienki Park</b><small data-i18n="mock_place">A walk, together</small>
-        </div>
-        <div class="mock-card mock-place">
-          <div class="mock-place-art art2"></div>
-          <b>Hala Koszyki</b><small data-i18n="mock_place2">Coffee or food</small>
-        </div>
-        <div class="mock-bar"><span></span><span></span><span class="on"></span></div>
+    <div class="phone phone-side phone-left"><div class="screen">
+      <div class="m-top"><b>chance<em>.</em></b><span data-i18n="mock_groups">Grupy</span></div>
+      <div class="m-chiprow"><span class="on" data-i18n="mock_explore">Odkrywaj</span><span data-i18n="mock_mine">Moje grupy</span><span data-i18n="mock_places">Miejsca</span></div>
+      <div class="m-group"><i class="avatar a1">K</i><div><b data-i18n="mock_g1">Kawa i rozmowy</b><small data-i18n="mock_g1s">Wspólne zainteresowanie</small></div></div>
+      <div class="m-group"><i class="avatar a2">B</i><div><b data-i18n="mock_g2">Bieganie nad Wisłą</b><small data-i18n="mock_g2s">Aktywność w mieście</small></div></div>
+      <div class="m-place"><div class="m-place-art"></div><b>Łazienki Królewskie</b><small data-i18n="mock_walk">Spacer we dwoje</small></div>
+      <div class="m-bar"><span></span><span class="on"></span><span></span></div>
+    </div></div>
+    <div class="phone phone-main"><div class="screen">
+      <div class="m-top"><span class="m-city">Warszawa</span><i class="avatar a3"></i></div>
+      <div class="m-hero">
+        <svg viewBox="0 0 100 100" class="m-mark"><path d="M50 87 C39 78 12 59 12 37 C12 19 25 10 39 15 C45 17 49 22 50 28 C55 15 70 10 82 19 C99 33 86 58 50 87Z" fill="none" stroke="#403832" stroke-width="4" stroke-linejoin="round"/><path d="M50 50 C42 38 28 36 28 50 C28 64 42 62 50 50 C58 38 72 36 72 50 C72 64 58 62 50 50Z" fill="none" stroke="#A94E38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="m-profile"><b data-i18n="mock_name">Twój profil, Twoje zdjęcia</b><small data-i18n="mock_sub">Bez zdjęć z banku zdjęć</small></div>
       </div>
-    </div>
-    <div class="phone phone-front">
-      <div class="screen">
-        <div class="mock-top"><span class="mock-city">Warsaw</span><span class="mock-avatar"></span></div>
-        <div class="mock-hero-art">
-          <svg viewBox="0 0 100 100" class="mock-mark"><path d="M50 87 C39 78 12 59 12 37 C12 19 25 10 39 15 C45 17 49 22 50 28 C55 15 70 10 82 19 C99 33 86 58 50 87Z" fill="none" stroke="#403832" stroke-width="4" stroke-linejoin="round"/><path d="M50 50 C42 38 28 36 28 50 C28 64 42 62 50 50 C58 38 72 36 72 50 C72 64 58 62 50 50Z" fill="none" stroke="#A94E38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="mock-lines"><i class="w60"></i><i class="w40"></i></div>
-        <div class="mock-actions"><span class="pass">✕</span><span class="text" data-i18n="mock_text">Text</span><span class="like">♥</span></div>
-        <div class="mock-bar"><span class="on"></span><span></span><span></span></div>
-      </div>
-    </div>
+      <div class="m-actions"><span>✕</span><span class="m-text" data-i18n="mock_text">Napisz</span><span class="m-like">♥</span></div>
+      <div class="m-bar"><span class="on"></span><span></span><span></span></div>
+    </div></div>
+    <div class="phone phone-side phone-right"><div class="screen">
+      <div class="m-top"><i class="avatar a2"></i><b data-i18n="mock_chat">Rozmowa</b><span></span></div>
+      <div class="bubble them" data-i18n="mock_b1">Cześć! Łazienki w sobotę?</div>
+      <div class="bubble me" data-i18n="mock_b2">Brzmi świetnie ☕</div>
+      <div class="bubble them voice"><i></i><i></i><i></i><i></i><i></i><small>0:12</small></div>
+      <div class="m-place mini"><div class="m-place-art art2"></div><b>Hala Koszyki</b><small data-i18n="mock_coffee">Kawa albo jedzenie</small></div>
+      <div class="m-bar"><span></span><span></span><span class="on"></span></div>
+    </div></div>
   </div>
-  <p class="mock-note" data-i18n="mock_note">Illustrative screens, based on the real app.</p>
+  <p class="mock-note" data-i18n="mock_note">Ekrany poglądowe oparte na prawdziwej aplikacji. Bez prawdziwych użytkowników i zdjęć z banku zdjęć.</p>
 </section>
 
-<!-- PILLARS -->
-<section class="section" id="different">
-  <h2 class="reveal" data-i18n="pillars_title">More than swiping</h2>
-  <p class="sub reveal" data-i18n="pillars_sub">Chance helps you move from discovery to conversation — and, when you choose, to shared experiences.</p>
+<section class="section" id="experience">
+  <p class="eyebrow reveal" data-i18n="diff_eyebrow">Dlaczego Chance</p>
+  <h2 class="reveal" data-i18n="diff_title">Więź zaczyna się po dopasowaniu.</h2>
   <div class="pillars">
-    <article class="pillar reveal">
-      <span class="num">01</span>
-      <h3 data-i18n="p1_title">Meet someone</h3>
-      <p data-i18n="p1_text">Discover people, express interest, match and start a real conversation.</p>
-    </article>
-    <article class="pillar reveal">
-      <span class="num">02</span>
-      <h3 data-i18n="p2_title">Find your people</h3>
-      <p data-i18n="p2_text">Explore groups and meet people around shared interests.</p>
-    </article>
-    <article class="pillar reveal">
-      <span class="num">03</span>
-      <h3 data-i18n="p3_title">Go somewhere together</h3>
-      <p data-i18n="p3_text">Discover places in Warsaw and share ideas with matches or groups.</p>
-    </article>
+    <article class="pillar reveal"><span class="num">01</span><h3 data-i18n="p1_title">Poznaj kogoś</h3><p data-i18n="p1_text">Odkrywaj osoby, które naprawdę chcesz poznać. Zacznij rozmowę i zobacz, dokąd prowadzi.</p></article>
+    <article class="pillar reveal"><span class="num">02</span><h3 data-i18n="p2_title">Znajdź swoich ludzi</h3><p data-i18n="p2_text">Grupy wokół wspólnych zainteresowań — nie wszystko musi zaczynać się od randki.</p></article>
+    <article class="pillar reveal"><span class="num">03</span><h3 data-i18n="p3_title">Zróbcie coś razem</h3><p data-i18n="p3_text">Prawdziwe miejsca w Warszawie, które możesz zaproponować dopasowaniu lub grupie.</p></article>
   </div>
 </section>
 
-<!-- HOW -->
 <section class="section alt" id="how">
-  <h2 class="reveal" data-i18n="how_title">How Chance works</h2>
-  <ol class="steps">
-    <li class="reveal"><span>1</span><div><h3 data-i18n="s1_title">Create your profile</h3><p data-i18n="s1_text">Your photos, your choices, who you are looking for.</p></div></li>
-    <li class="reveal"><span>2</span><div><h3 data-i18n="s2_title">Discover people</h3><p data-i18n="s2_text">See people in Warsaw who match what you chose.</p></div></li>
-    <li class="reveal"><span>3</span><div><h3 data-i18n="s3_title">Match and talk</h3><p data-i18n="s3_text">When interest is mutual, chat — text or voice.</p></div></li>
-    <li class="reveal"><span>4</span><div><h3 data-i18n="s4_title">Find your people, explore places</h3><p data-i18n="s4_text">Join a group, or share a place worth meeting at.</p></div></li>
+  <p class="eyebrow reveal" data-i18n="how_eyebrow">Aplikacja</p>
+  <h2 class="reveal" data-i18n="how_title">Zaprojektowana dla prawdziwego życia.</h2>
+  <p class="sub reveal" data-i18n="how_sub">Te funkcje są już zbudowane i testowane wewnętrznie przed zamkniętą betą w Warszawie.</p>
+  <div class="feat-grid reveal">
+    <article><h3 data-i18n="f1t">Odkrywaj ludzi</h3><p data-i18n="f1">Feed pokazuje tylko grupy osób, które sam wybierzesz. Nic nie jest zaznaczone za Ciebie.</p></article>
+    <article><h3 data-i18n="f2t">Napisz od razu</h3><p data-i18n="f2">Polubienie z wiadomością pozwala zacząć rozmowę bez czekania na idealny moment.</p></article>
+    <article><h3 data-i18n="f3t">Wiadomości głosowe</h3><p data-i18n="f3">Usłysz osobę za profilem — w rozmowach i grupach.</p></article>
+    <article><h3 data-i18n="f4t">Grupy</h3><p data-i18n="f4">Społeczności wokół zainteresowań, z prośbami o dołączenie.</p></article>
+    <article><h3 data-i18n="f5t">Miejsca w Warszawie</h3><p data-i18n="f5">Katalog 175 miejsc, które warto zaproponować — zawsze masz dokąd zaprosić.</p></article>
+    <article><h3 data-i18n="f6t">Drzemka profilu</h3><p data-i18n="f6">Ukryj profil i zrób przerwę, kiedy jej potrzebujesz.</p></article>
+  </div>
+  <ol class="steps reveal">
+    <li><span>1</span><div><h3 data-i18n="s1t">Utwórz profil</h3><p data-i18n="s1">Krótka rejestracja: podstawy, kogo szukasz, zainteresowania.</p></div></li>
+    <li><span>2</span><div><h3 data-i18n="s2t">Odkrywaj i rozmawiaj</h3><p data-i18n="s2">Wzajemne zainteresowanie otwiera rozmowę.</p></div></li>
+    <li><span>3</span><div><h3 data-i18n="s3t">Spotkaj się w prawdziwym miejscu</h3><p data-i18n="s3">Zaproponuj miejsce z katalogu — bez udostępniania lokalizacji na żywo.</p></div></li>
   </ol>
 </section>
 
-<!-- FEATURES -->
-<section class="section" id="features">
-  <h2 class="reveal" data-i18n="feat_title">Already built, being tested</h2>
-  <p class="sub reveal" data-i18n="feat_sub">Chance is in pre-beta. These features exist in the app today and will be tested with the first Warsaw community.</p>
-  <ul class="feat-grid reveal">
-    <li data-i18n="f1">Intentional profile choices</li>
-    <li data-i18n="f2">Discover people near you</li>
-    <li data-i18n="f3">Likes and mutual matches</li>
-    <li data-i18n="f4">Private conversations</li>
-    <li data-i18n="f5">Voice messages</li>
-    <li data-i18n="f6">Social groups with join requests</li>
-    <li data-i18n="f7">A directory of 175 Warsaw places</li>
-    <li data-i18n="f8">Share places with matches or groups</li>
-    <li data-i18n="f9">Profile photos, privately served</li>
-    <li data-i18n="f10">Five languages: EN · PL · UZ · RU · UA</li>
-    <li data-i18n="f11">Snooze when you need a break</li>
-    <li data-i18n="f12">Live-photo verification flow, in testing</li>
+<section class="section split" id="groups">
+  <div class="reveal">
+    <p class="eyebrow" data-i18n="g_eyebrow">Społeczność</p>
+    <h2 data-i18n="g_title">Znajdź ludzi takich jak Ty.</h2>
+    <p class="sub" data-i18n="g_text">Czasem zaczyna się od wspólnego zainteresowania i rozmowy w grupie, w której czujesz się swobodnie. Chance łączy randki z poznawaniem ludzi — bez udawania, że społeczność już istnieje, zanim się pojawi.</p>
+  </div>
+  <ul class="tags reveal" aria-label="Zainteresowania">
+    <li data-i18n="tag1">Kawa</li><li data-i18n="tag2">Sport</li><li data-i18n="tag3">Muzyka</li>
+    <li data-i18n="tag4">Książki</li><li data-i18n="tag5">Gry</li><li data-i18n="tag6">Spacery</li>
+    <li data-i18n="tag7">Kino</li><li data-i18n="tag8">Jedzenie</li>
   </ul>
 </section>
 
-<!-- WARSAW -->
-<section class="section warsaw" id="beta">
-  <div class="reveal">
-    <p class="eyebrow light" data-i18n="w_eyebrow">Warsaw first</p>
-    <h2 data-i18n="w_title">Made for real life in Warsaw.</h2>
-    <p data-i18n="w_text">Chance starts locally, with a small founding community, so discovery stays active and meaningful — local people, local places, shared interests, and feedback that shapes what comes next.</p>
-    <a class="btn btn-light" href="#waitlist" data-i18n="w_cta">Join the founding list</a>
+<section class="warsaw" id="warsaw">
+  <div class="warsaw-inner reveal">
+    <p class="eyebrow light" data-i18n="w_eyebrow">Najpierw Warszawa</p>
+    <h2 data-i18n="w_title">Twoje miasto. Twoi ludzie. Twoja szansa.</h2>
+    <p data-i18n="w_text">Warszawa jest pełna ludzi, miejsc i możliwości. Chance zaczyna lokalnie, z małą społecznością, żeby odkrywanie było aktywne i prawdziwe.</p>
+    <p class="warsaw-stat"><strong>175</strong><span data-i18n="w_stat">miejsc w katalogu Warszawy, które warto zaproponować</span></p>
+    <a class="btn btn-light" href="#early" data-i18n="cta_main">Wczesny dostęp</a>
   </div>
 </section>
 
-<!-- SAFETY -->
 <section class="section" id="safety">
-  <h2 class="reveal" data-i18n="safe_title">Safety, honestly</h2>
-  <p class="sub reveal" data-i18n="safe_sub">Safety is being built into the experience. The closed beta will help us test and improve trust features — and you always stay in control of whether, and with whom, you engage.</p>
+  <p class="eyebrow reveal" data-i18n="safe_eyebrow">Zaufanie</p>
+  <h2 class="reveal" data-i18n="safe_title">Bezpieczniej poznawać nowych ludzi.</h2>
+  <p class="sub reveal" data-i18n="safe_sub">Mówimy wprost, co działa, co jest w testach, a co dopiero powstaje. Żadna aplikacja nie jest w 100% bezpieczna.</p>
   <div class="pillars">
-    <article class="pillar reveal"><h3 data-i18n="safe1_title">Report and block</h3><p data-i18n="safe1_text">Reporting, blocking and moderation tools are part of the app and its beta testing.</p></article>
-    <article class="pillar reveal"><h3 data-i18n="safe2_title">Verification in testing</h3><p data-i18n="safe2_text">A live-photo verification flow is being prepared for beta. Not every user is verified.</p></article>
-    <article class="pillar reveal"><h3 data-i18n="safe3_title">Your choices</h3><p data-i18n="safe3_text">You choose who you are looking for, when to snooze, and when to leave a conversation.</p></article>
+    <article class="pillar reveal"><span class="badge" data-i18n="badge_now">W aplikacji</span><h3 data-i18n="safe1t">Zgłaszanie i blokowanie</h3><p data-i18n="safe1">Narzędzia zgłaszania, blokowania i moderacji oraz drzemka profilu.</p></article>
+    <article class="pillar reveal"><span class="badge" data-i18n="badge_test">W testach</span><h3 data-i18n="safe2t">Weryfikacja zdjęciem na żywo</h3><p data-i18n="safe2">Opcjonalna, ale mocno zalecana. Nie każdy profil jest zweryfikowany.</p></article>
+    <article class="pillar reveal"><span class="badge" data-i18n="badge_next">Przed betą</span><h3 data-i18n="safe3t">Zasady i prywatność</h3><p data-i18n="safe3">Regulamin, polityka prywatności i zasady społeczności opublikujemy przed zaproszeniem pierwszych użytkowników. Aplikacja jest tylko dla osób 18+.</p></article>
   </div>
 </section>
 
-<!-- WAITLIST -->
-<section class="section alt" id="waitlist">
-  <div class="waitlist reveal">
-    <h2 data-i18n="wl_title">Be one of the first to give Chance a chance.</h2>
-    <p class="sub" data-i18n="wl_sub">Chance is starting in Warsaw with a small closed-beta community. Join the list to hear when invitations open and help shape what comes next.</p>
-    <p class="form-msg error" data-i18n="msg_closed">The waitlist is not open yet. Follow us on Instagram for launch news.</p>
-    <form id="waitlistForm" novalidate>
-      <div class="field">
-        <label for="wlEmail" data-i18n="wl_email">Email</label>
-        <input id="wlEmail" name="email" type="email" autocomplete="email" required>
-      </div>
-      <div class="field">
-        <label for="wlCity" data-i18n="wl_city">City</label>
-        <input id="wlCity" name="city" type="text" autocomplete="address-level2" value="Warsaw">
-      </div>
-      <fieldset class="field">
-        <legend data-i18n="wl_interest">I am interested in</legend>
-        <div class="chips">
-          <label><input type="radio" name="interest" value="dating"><span data-i18n="wl_dating">Dating</span></label>
-          <label><input type="radio" name="interest" value="groups"><span data-i18n="wl_groups">Groups</span></label>
-          <label><input type="radio" name="interest" value="both"><span data-i18n="wl_both">Both</span></label>
-        </div>
-      </fieldset>
-      <label class="check"><input type="checkbox" id="wlAge" required><span data-i18n="wl_age">I confirm I am 18 or older.</span></label>
-      <label class="check"><input type="checkbox" id="wlConsent" required><span data-i18n="wl_consent">I agree to receive emails about the Chance closed beta. I can unsubscribe at any time.</span></label>
-      <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" id="wlHp" tabindex="-1" autocomplete="off"></label></div>
-      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
-      <button class="btn btn-wide" type="submit" id="wlSubmit" data-i18n="wl_submit">Join the waitlist</button>
-      <p class="fine" data-i18n="wl_privacy">We only use your email for beta invitations and updates. No spam, no selling your data.</p>
-    </form>
+<section class="section alt" id="early">
+  <div class="early reveal">
+    <p class="eyebrow" data-i18n="e_eyebrow">Wczesny dostęp</p>
+    <h2 data-i18n="e_title">Bądź wśród pierwszych w Warszawie.</h2>
+    <p class="sub" data-i18n="e_text">Lista oczekujących nie jest jeszcze otwarta, więc nie zbieramy e-maili przez formularz, który niczego nie zapisuje. Gdy otworzymy zaproszenia do zamkniętej bety, ogłosimy to najpierw na Instagramie.</p>
+    <a class="btn" href="https://www.instagram.com/chance_dating_app/" rel="noopener" data-i18n="e_cta">Obserwuj @chance_dating_app</a>
+    <p class="fine" data-i18n="e_fine">Bez wymyślonych dat, liczników i fałszywej pilności. Dobre rzeczy zaczynają się od szansy.</p>
   </div>
 </section>
 
-<!-- FAQ -->
 <section class="section" id="faq">
-  <h2 class="reveal" data-i18n="faq_title">Questions</h2>
+  <h2 class="reveal" data-i18n="faq_title">Pytania</h2>
   <div class="faq reveal">
-    <details><summary data-i18n="q1">What is Chance?</summary><p data-i18n="a1">A warmer dating and social discovery app: meet someone, find your people in groups, and discover Warsaw places together.</p></details>
-    <details><summary data-i18n="q2">Where is Chance launching?</summary><p data-i18n="a2">Warsaw, Poland first — starting local keeps the community active and real.</p></details>
-    <details><summary data-i18n="q3">When can I join?</summary><p data-i18n="a3">Invitations open in small waves during the closed beta. Join the waitlist and we will email you when your wave opens. No fixed date yet — we would rather be honest than invent one.</p></details>
-    <details><summary data-i18n="q4">Is Chance only for dating?</summary><p data-i18n="a4">No. Dating is at its heart, but groups and places help you meet people around shared interests too.</p></details>
-    <details><summary data-i18n="q5">How does verification work?</summary><p data-i18n="a5">A live-photo verification flow is being tested for beta. It is optional and strongly encouraged; it does not mean every profile is verified.</p></details>
-    <details><summary data-i18n="q6">How will my information be used?</summary><p data-i18n="a6">Waitlist emails are used only for beta invitations and updates. We do not sell your data.</p></details>
-    <details><summary data-i18n="q7">Is the beta available outside Warsaw?</summary><p data-i18n="a7">Not yet. You can still join the list and tell us your city — it helps us choose where Chance goes next.</p></details>
-    <details><summary data-i18n="q8">How can I share feedback?</summary><p data-i18n="a8">Message us on Instagram, or use the feedback option inside the app once you are in the beta.</p></details>
+    <details><summary data-i18n="q1">Czym jest Chance?</summary><p data-i18n="a1">Cieplejsza aplikacja randkowa i społecznościowa: poznaj kogoś, znajdź swoich ludzi w grupach i odkrywajcie razem miejsca w Warszawie.</p></details>
+    <details><summary data-i18n="q2">Czy Chance jest tylko do randek?</summary><p data-i18n="a2">Nie. Randki są sercem, ale grupy i miejsca pomagają też poznawać ludzi o wspólnych zainteresowaniach.</p></details>
+    <details><summary data-i18n="q3">Dlaczego najpierw Warszawa?</summary><p data-i18n="a3">Lokalny start z małą społecznością utrzymuje odkrywanie aktywnym i prawdziwym.</p></details>
+    <details><summary data-i18n="q4">Jak działa wczesny dostęp?</summary><p data-i18n="a4">Zamknięta beta jeszcze się nie otworzyła. Ogłosimy ją na Instagramie; nie podajemy daty, której nie jesteśmy pewni.</p></details>
+    <details><summary data-i18n="q5">Jak działa weryfikacja?</summary><p data-i18n="a5">Weryfikacja zdjęciem na żywo jest w testach. Jest opcjonalna i zalecana; nie oznacza, że każdy profil jest zweryfikowany.</p></details>
+    <details><summary data-i18n="q6">Czy Chance działa na iPhone i Androidzie?</summary><p data-i18n="a6">Chance działa jako aplikacja webowa w przeglądarce telefonu i komputera. Wersja do sklepów z aplikacjami jest rozważana na etap bety.</p></details>
+    <details><summary data-i18n="q7">Jak zgłosić kogoś?</summary><p data-i18n="a7">W aplikacji możesz zgłosić i zablokować profil lub rozmowę; zgłoszenia trafiają do moderacji.</p></details>
+    <details><summary data-i18n="q8">Czy Chance jest darmowe?</summary><p data-i18n="a8">Model cenowy nie jest jeszcze ustalony. Nie obiecujemy funkcji premium, których nie ma.</p></details>
   </div>
 </section>
 </main>
 
 <footer class="footer">
-  <div class="brand"><img src="assets/logo.svg" alt="" width="30" height="30"><span>chance.</span></div>
-  <p data-i18n="foot_tag">Where connections become endless.</p>
-  <nav aria-label="Footer">
+  <div>
+    <div class="brand"><img src="assets/logo.svg" alt="" width="32" height="32"><span>chance<em>.</em></span></div>
+    <p data-i18n="foot_tag">Gdzie więzi stają się nieskończone.</p>
+  </div>
+  <nav aria-label="Stopka">
+    <a href="#experience" data-i18n="nav_exp">Doświadczenie</a>
+    <a href="#safety" data-i18n="nav_safety">Bezpieczeństwo</a>
+    <a href="#early" data-i18n="cta_main">Wczesny dostęp</a>
     <a href="https://www.instagram.com/chance_dating_app/" rel="noopener">Instagram</a>
-    <a href="#safety" data-i18n="nav_safety">Safety</a>
-    <a href="#waitlist" data-i18n="nav_join">Join waitlist</a>
   </nav>
-  <p class="fine">© 2026 chance. · Warsaw</p>
+  <p class="fine">© <span id="year">2026</span> chance. · Warszawa · 18+</p>
 </footer>
-<script src="assets/i18n.js?v=2"></script>
-<script src="assets/app.js?v=2"></script>
+<script src="assets/i18n.js?v=3"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>
