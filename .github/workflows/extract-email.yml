@@ -1,0 +1,36 @@
+name: Extract email bundle
+on:
+  push:
+    paths:
+      - chance-email-deploy.zip
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract email bundle
+        run: |
+          set -e
+          rm -rf _email_tmp && mkdir _email_tmp
+          unzip -o chance-email-deploy.zip -d _email_tmp
+          find _email_tmp -type f | sort
+          mkdir -p assets email-templates
+          logo=$(find _email_tmp -name email-logo.png | head -1)
+          test -n "$logo"
+          cp "$logo" assets/email-logo.png
+          count=$(find _email_tmp -path '*/templates/*.html' | wc -l)
+          if [ "$count" -gt 0 ]; then
+            find _email_tmp -path '*/templates/*.html' -exec cp {} email-templates/ \;
+          else
+            find _email_tmp -name '*.html' -exec cp {} email-templates/ \;
+          fi
+          ls -l assets/email-logo.png email-templates
+          rm -rf _email_tmp chance-email-deploy.zip .github/workflows/extract-email.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add email logo and templates, remove temporary bundle"
+          git push
